@@ -13,3 +13,4 @@ Other thing to test, but not necessarily cross tested:
 Test pass critérium:
 - Build should not fail
 - Maybe use snapshot of bundle and node_modules file structure ?
+- Maybe run the bundle and check it's output ?
